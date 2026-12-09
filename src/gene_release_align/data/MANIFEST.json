@@ -1,0 +1,331 @@
+{
+  "format": 1,
+  "species": "homo_sapiens",
+  "assembly": "GRCh38",
+  "releases": [
+    80,
+    110
+  ],
+  "built": "2026-12-05",
+  "builder": "gene-release-align 0.1.0",
+  "files": {
+    "events": {
+      "name": "stable_id_events_80_110.tsv.gz",
+      "rows": 5477,
+      "sha256": "8a2f2b292f807915b399f26fcc2568e6453b02829f2a41cb9a4baaf70c926556"
+    },
+    "genes": {
+      "name": "genes_80_110.tsv.gz",
+      "rows": 161803,
+      "sha256": "cec00053679279ea69b036408f66b4843119ab1ad1712ad23e01826abd28267d"
+    },
+    "hgnc": {
+      "name": "hgnc_2024-03.tsv.gz",
+      "rows": 45637,
+      "sha256": "f24bef2c6aaf7a9f5b071fbcc9695746a66c3fe06eba4680bd872d6172021d91"
+    }
+  },
+  "sources": {
+    "mapping_session": {
+      "file": "mapping_session.txt",
+      "sha256_uncompressed": "93681167244787781af22b4b5e4ee9db130dcc48d7646da1c4c96af212ad3e56",
+      "url": "https://ftp.ensembl.org/pub/release-110/mysql/homo_sapiens_core_110_38/mapping_session.txt.gz"
+    },
+    "stable_id_event": {
+      "file": "stable_id_event.txt",
+      "sha256_uncompressed": "9a74f08974a7b2164870711b690c7873d284242b48dbcb51b6e3f7f7811043f4",
+      "url": "https://ftp.ensembl.org/pub/release-110/mysql/homo_sapiens_core_110_38/stable_id_event.txt.gz"
+    },
+    "gtf_80": {
+      "file": "Homo_sapiens.GRCh38.80.gtf.gz",
+      "sha256_uncompressed": "39ecc268c35bbec39a0be8fdaffebad730a06a84125af44c3c8b88470184a76f",
+      "url": "https://ftp.ensembl.org/pub/release-80/gtf/homo_sapiens/Homo_sapiens.GRCh38.80.gtf.gz"
+    },
+    "gtf_81": {
+      "file": "Homo_sapiens.GRCh38.81.gtf.gz",
+      "sha256_uncompressed": "abe0436e7112c8012f21cac0f634fcd26660d3aff09deb076d3af69b4ff343da",
+      "url": "https://ftp.ensembl.org/pub/release-81/gtf/homo_sapiens/Homo_sapiens.GRCh38.81.gtf.gz"
+    },
+    "gtf_82": {
+      "file": "Homo_sapiens.GRCh38.82.gtf.gz",
+      "sha256_uncompressed": "c6a30e8ac6553e18f066b1e54fab4de555717ffc902bf9fa32515515cf3e9980",
+      "url": "https://ftp.ensembl.org/pub/release-82/gtf/homo_sapiens/Homo_sapiens.GRCh38.82.gtf.gz"
+    },
+    "gtf_83": {
+      "file": "Homo_sapiens.GRCh38.83.gtf.gz",
+      "sha256_uncompressed": "1c797365a8dffd8e500d9a6cca7766e7f93556c2c05e6053028fea2ae2d803d6",
+      "url": "https://ftp.ensembl.org/pub/release-83/gtf/homo_sapiens/Homo_sapiens.GRCh38.83.gtf.gz"
+    },
+    "gtf_84": {
+      "file": "Homo_sapiens.GRCh38.84.gtf.gz",
+      "sha256_uncompressed": "586ed552d5c28e30144ff8aaa982d7cf6063336df30a8387f8eb68b0c7bb61d9",
+      "url": "https://ftp.ensembl.org/pub/release-84/gtf/homo_sapiens/Homo_sapiens.GRCh38.84.gtf.gz"
+    },
+    "gtf_85": {
+      "file": "Homo_sapiens.GRCh38.85.gtf.gz",
+      "sha256_uncompressed": "0be231571240be0a0b4e2277efd7e85c786ef3ef2a34209a61efb440fd2c8f5a",
+      "url": "https://ftp.ensembl.org/pub/release-85/gtf/homo_sapiens/Homo_sapiens.GRCh38.85.gtf.gz"
+    },
+    "gtf_86": {
+      "file": "Homo_sapiens.GRCh38.86.gtf.gz",
+      "sha256_uncompressed": "b5b4cf2347b89324ad97380543f68df88063b9773fccb9ba09057db036aa1bb7",
+      "url": "https://ftp.ensembl.org/pub/release-86/gtf/homo_sapiens/Homo_sapiens.GRCh38.86.gtf.gz"
+    },
+    "gtf_87": {
+      "file": "Homo_sapiens.GRCh38.87.gtf.gz",
+      "sha256_uncompressed": "e135fcd3f39c9e27912dfcf0891691a0dc7d7d9b72da5c01aee5498aedfc5841",
+      "url": "https://ftp.ensembl.org/pub/release-87/gtf/homo_sapiens/Homo_sapiens.GRCh38.87.gtf.gz"
+    },
+    "gtf_88": {
+      "file": "Homo_sapiens.GRCh38.88.gtf.gz",
+      "sha256_uncompressed": "0e4bf2ca5637761868cb28b7f3f4013a47b196f82a1816ac215497ef86dd5f52",
+      "url": "https://ftp.ensembl.org/pub/release-88/gtf/homo_sapiens/Homo_sapiens.GRCh38.88.gtf.gz"
+    },
+    "gtf_89": {
+      "file": "Homo_sapiens.GRCh38.89.gtf.gz",
+      "sha256_uncompressed": "6944d00039f2a3d7b38383ccc81a30fe494d465341978ed8910f04d330fde626",
+      "url": "https://ftp.ensembl.org/pub/release-89/gtf/homo_sapiens/Homo_sapiens.GRCh38.89.gtf.gz"
+    },
+    "gtf_90": {
+      "file": "Homo_sapiens.GRCh38.90.gtf.gz",
+      "sha256_uncompressed": "57679c62f4cdad35ca632f81c67685afbeae5fd75b35163ac9789016192e1ab8",
+      "url": "https://ftp.ensembl.org/pub/release-90/gtf/homo_sapiens/Homo_sapiens.GRCh38.90.gtf.gz"
+    },
+    "gtf_91": {
+      "file": "Homo_sapiens.GRCh38.91.gtf.gz",
+      "sha256_uncompressed": "739258862a8ca91e0a6fbaa0d17194665cac0f9bae9991af9beaf39f0aef0bda",
+      "url": "https://ftp.ensembl.org/pub/release-91/gtf/homo_sapiens/Homo_sapiens.GRCh38.91.gtf.gz"
+    },
+    "gtf_92": {
+      "file": "Homo_sapiens.GRCh38.92.gtf.gz",
+      "sha256_uncompressed": "cce9f40b47c41ce1aa5b4e85b47c558795d154eb16d42a23578c3228a9bef274",
+      "url": "https://ftp.ensembl.org/pub/release-92/gtf/homo_sapiens/Homo_sapiens.GRCh38.92.gtf.gz"
+    },
+    "gtf_93": {
+      "file": "Homo_sapiens.GRCh38.93.gtf.gz",
+      "sha256_uncompressed": "4544a3839eed9dda630b523fe5ed5bf37cb163060240d1ae1169d05d9e5babab",
+      "url": "https://ftp.ensembl.org/pub/release-93/gtf/homo_sapiens/Homo_sapiens.GRCh38.93.gtf.gz"
+    },
+    "gtf_94": {
+      "file": "Homo_sapiens.GRCh38.94.gtf.gz",
+      "sha256_uncompressed": "ab5d59ee6d86d41d21b7a3cccf31033a0a0e63fac3e8c15e4052d8d90e5fa02b",
+      "url": "https://ftp.ensembl.org/pub/release-94/gtf/homo_sapiens/Homo_sapiens.GRCh38.94.gtf.gz"
+    },
+    "gtf_95": {
+      "file": "Homo_sapiens.GRCh38.95.gtf.gz",
+      "sha256_uncompressed": "5af688bb9793da7b03711843a2e7270193565ee67176bd07b376f3f4a6dc73d7",
+      "url": "https://ftp.ensembl.org/pub/release-95/gtf/homo_sapiens/Homo_sapiens.GRCh38.95.gtf.gz"
+    },
+    "gtf_96": {
+      "file": "Homo_sapiens.GRCh38.96.gtf.gz",
+      "sha256_uncompressed": "03bc294a5dd09541f07a588f076d088c8e5fdc5cdaeaaa8356482a7d11b36578",
+      "url": "https://ftp.ensembl.org/pub/release-96/gtf/homo_sapiens/Homo_sapiens.GRCh38.96.gtf.gz"
+    },
+    "gtf_97": {
+      "file": "Homo_sapiens.GRCh38.97.gtf.gz",
+      "sha256_uncompressed": "522c68a455abea5cd7a4940c5e373c8472685740e16257273c8ebc96c1bb3b23",
+      "url": "https://ftp.ensembl.org/pub/release-97/gtf/homo_sapiens/Homo_sapiens.GRCh38.97.gtf.gz"
+    },
+    "gtf_98": {
+      "file": "Homo_sapiens.GRCh38.98.gtf.gz",
+      "sha256_uncompressed": "30691fd2a4561480aa898618b425a0a86770296765ac8a3ef03c7cc30133c325",
+      "url": "https://ftp.ensembl.org/pub/release-98/gtf/homo_sapiens/Homo_sapiens.GRCh38.98.gtf.gz"
+    },
+    "gtf_99": {
+      "file": "Homo_sapiens.GRCh38.99.gtf.gz",
+      "sha256_uncompressed": "7d4bf186c4ec82e74d15cf1e3652070d62408e14af6e6e1ff8ff0dfedc7da447",
+      "url": "https://ftp.ensembl.org/pub/release-99/gtf/homo_sapiens/Homo_sapiens.GRCh38.99.gtf.gz"
+    },
+    "gtf_100": {
+      "file": "Homo_sapiens.GRCh38.100.gtf.gz",
+      "sha256_uncompressed": "de02b7016e4e80a4f1aadca45462213bac0dfc41311430435f3cf6e8cc09c794",
+      "url": "https://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz"
+    },
+    "gtf_101": {
+      "file": "Homo_sapiens.GRCh38.101.gtf.gz",
+      "sha256_uncompressed": "ec171d5097ad10b3245e7b350a7e0e31fbb5e91527e239c8bce7fff878b22098",
+      "url": "https://ftp.ensembl.org/pub/release-101/gtf/homo_sapiens/Homo_sapiens.GRCh38.101.gtf.gz"
+    },
+    "gtf_102": {
+      "file": "Homo_sapiens.GRCh38.102.gtf.gz",
+      "sha256_uncompressed": "ba59fd5973deac676c7423115d45ca415b1a37828b6bce0555764defaf542878",
+      "url": "https://ftp.ensembl.org/pub/release-102/gtf/homo_sapiens/Homo_sapiens.GRCh38.102.gtf.gz"
+    },
+    "gtf_103": {
+      "file": "Homo_sapiens.GRCh38.103.gtf.gz",
+      "sha256_uncompressed": "a1ec7966a4bbfaa4efacd647b1f9cd5e3a1ebe8597a36a57948fbc04e020ab57",
+      "url": "https://ftp.ensembl.org/pub/release-103/gtf/homo_sapiens/Homo_sapiens.GRCh38.103.gtf.gz"
+    },
+    "gtf_104": {
+      "file": "Homo_sapiens.GRCh38.104.gtf.gz",
+      "sha256_uncompressed": "f3de2bccc02877709272a0ce66af59a2922d407a4076541bc5a65c9d3518581e",
+      "url": "https://ftp.ensembl.org/pub/release-104/gtf/homo_sapiens/Homo_sapiens.GRCh38.104.gtf.gz"
+    },
+    "gtf_105": {
+      "file": "Homo_sapiens.GRCh38.105.gtf.gz",
+      "sha256_uncompressed": "63e58152b6fc400cc83a557a8241adc65b9893b39591f6fc03074a226b358782",
+      "url": "https://ftp.ensembl.org/pub/release-105/gtf/homo_sapiens/Homo_sapiens.GRCh38.105.gtf.gz"
+    },
+    "gtf_106": {
+      "file": "Homo_sapiens.GRCh38.106.gtf.gz",
+      "sha256_uncompressed": "4fd048f6584a10781d62e47a8e613e53ad90c36d6173464b696b1583fd59632a",
+      "url": "https://ftp.ensembl.org/pub/release-106/gtf/homo_sapiens/Homo_sapiens.GRCh38.106.gtf.gz"
+    },
+    "gtf_107": {
+      "file": "Homo_sapiens.GRCh38.107.gtf.gz",
+      "sha256_uncompressed": "6b821f6383a73989166b1dea49c6f44bd679d006058a264d1c35c767fada9add",
+      "url": "https://ftp.ensembl.org/pub/release-107/gtf/homo_sapiens/Homo_sapiens.GRCh38.107.gtf.gz"
+    },
+    "gtf_108": {
+      "file": "Homo_sapiens.GRCh38.108.gtf.gz",
+      "sha256_uncompressed": "a71c1d73b430e32c4a5594bbbb02651edf293cd488df9f3423248a3ab1fcf68b",
+      "url": "https://ftp.ensembl.org/pub/release-108/gtf/homo_sapiens/Homo_sapiens.GRCh38.108.gtf.gz"
+    },
+    "gtf_109": {
+      "file": "Homo_sapiens.GRCh38.109.gtf.gz",
+      "sha256_uncompressed": "775bc40ef9213899bec2dc76d6e1ff9ac8ad253f0f9b79dbfaf6622a6d1aede4",
+      "url": "https://ftp.ensembl.org/pub/release-109/gtf/homo_sapiens/Homo_sapiens.GRCh38.109.gtf.gz"
+    },
+    "gtf_110": {
+      "file": "Homo_sapiens.GRCh38.110.gtf.gz",
+      "sha256_uncompressed": "12582b0db02ebe19c29c5733c6edaa62599fe934af593cb7f24423a14db3186c",
+      "url": "https://ftp.ensembl.org/pub/release-110/gtf/homo_sapiens/Homo_sapiens.GRCh38.110.gtf.gz"
+    },
+    "hgnc": {
+      "file": "hugos.txt",
+      "sha256_uncompressed": "915290e2e67a54555bad26914468b6ef4d884955a03be51008ca03ba4e2c0f64",
+      "url": "https://www.genenames.org/download/custom/"
+    }
+  },
+  "sessions": [
+    [
+      80,
+      81
+    ],
+    [
+      82,
+      83
+    ],
+    [
+      84,
+      85
+    ],
+    [
+      87,
+      88
+    ],
+    [
+      89,
+      90
+    ],
+    [
+      91,
+      92
+    ],
+    [
+      93,
+      94
+    ],
+    [
+      95,
+      96
+    ],
+    [
+      96,
+      97
+    ],
+    [
+      97,
+      98
+    ],
+    [
+      98,
+      99
+    ],
+    [
+      99,
+      100
+    ],
+    [
+      100,
+      101
+    ],
+    [
+      101,
+      102
+    ],
+    [
+      102,
+      103
+    ],
+    [
+      103,
+      104
+    ],
+    [
+      104,
+      105
+    ],
+    [
+      105,
+      106
+    ],
+    [
+      106,
+      107
+    ],
+    [
+      107,
+      108
+    ],
+    [
+      108,
+      109
+    ],
+    [
+      109,
+      110
+    ]
+  ],
+  "event_counts": {
+    "gene_events": 158383,
+    "version_bumps": 143817,
+    "created": 9089,
+    "retirements": 4965,
+    "changes": 512
+  },
+  "genes_per_release": {
+    "80": 65217,
+    "81": 65988,
+    "82": 60619,
+    "83": 60675,
+    "84": 60675,
+    "85": 58051,
+    "86": 58051,
+    "87": 58051,
+    "88": 58233,
+    "89": 58233,
+    "90": 58302,
+    "91": 58302,
+    "92": 58395,
+    "93": 58395,
+    "94": 58735,
+    "95": 58735,
+    "96": 58884,
+    "97": 60617,
+    "98": 60623,
+    "99": 60676,
+    "100": 60683,
+    "101": 60671,
+    "102": 60675,
+    "103": 60666,
+    "104": 60664,
+    "105": 61541,
+    "106": 61552,
+    "107": 61860,
+    "108": 62703,
+    "109": 62710,
+    "110": 62754
+  },
+  "hgnc_date": "2024-03"
+}

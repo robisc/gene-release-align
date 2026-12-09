@@ -1,0 +1,12 @@
+# Changelog
+
+## 0.1.0 (2026-12-09)
+
+First release.
+
+- `build_map`, `detect_release`, `align`, `GeneMap` (`apply`, `apply_anndata`, `to_frame`, `report`,
+  `provenance`) and the command line `gene-release-align detect | map | align | info | download`.
+- Reference data bundled in the wheel: genes of Ensembl releases 80–110 (human, GRCh38), the stable-ID
+  events of the 22 mapping sessions between them, and the HGNC table of March 2024.
+- `gene-release-align download` rebuilds the Ensembl tables from the Ensembl FTP site, also for releases
+  newer than 110.

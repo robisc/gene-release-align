@@ -1,0 +1,118 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gene-release-align"
+version = "0.1.0"
+description = "Align the gene identifiers of single-cell count matrices to one Ensembl release (human, GRCh38, releases 80-110)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Robin Schmitt" }]
+keywords = ["single-cell", "scRNA-seq", "Ensembl", "HGNC", "gene identifiers", "AnnData"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "pandas>=1.5",
+    "anndata>=0.8",
+]
+
+[project.urls]
+Homepage = "https://github.com/robisc/gene-release-align"
+Issues = "https://github.com/robisc/gene-release-align/issues"
+Changelog = "https://github.com/robisc/gene-release-align/blob/main/CHANGELOG.md"
+
+[project.scripts]
+gene-release-align = "gene_release_align.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+# Development environments (https://pixi.sh). `pixi run test`, `pixi run lint`, `pixi run build`.
+# Python comes from conda-forge; the package and its dependencies are installed from PyPI, as users get them.
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64"]
+
+[tool.pixi.dependencies]
+python = ">=3.10"
+
+[tool.pixi.pypi-dependencies]
+gene-release-align = { path = ".", editable = true }
+
+[tool.pixi.feature.py310.dependencies]
+python = "3.10.*"
+
+[tool.pixi.feature.py311.dependencies]
+python = "3.11.*"
+
+[tool.pixi.feature.py312.dependencies]
+python = "3.12.*"
+
+[tool.pixi.feature.py313.dependencies]
+python = "3.13.*"
+
+# the oldest versions of the dependencies that the package declares
+[tool.pixi.feature.oldest.pypi-dependencies]
+numpy = "==1.23.0"
+scipy = "==1.9.0"
+pandas = "==1.5.0"
+anndata = "==0.8.0"
+
+[tool.pixi.feature.build.dependencies]
+python-build = "*"
+twine = "*"
+
+[tool.pixi.feature.build.tasks]
+build = "python -m build"
+check-dist = "twine check dist/*"
+
+[tool.pixi.environments]
+default = ["dev", "build", "py313"]
+py310 = ["dev", "py310"]
+py311 = ["dev", "py311"]
+py312 = ["dev", "py312"]
+py313 = ["dev", "py313"]
+oldest = ["dev", "py310", "oldest"]
+
+[tool.pixi.tasks]
+test = "pytest"
+lint = "ruff check . && ruff format --check ."
+format = "ruff format . && ruff check --fix ."
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gene_release_align"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/tools", "/README.md", "/LICENSE", "/CHANGELOG.md", "/CITATION.cff", "/pyproject.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "network: needs internet access to the Ensembl FTP site (deselected by default)",
+]
+addopts = "-m 'not network'"
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests", "tools"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = [
+    "E501",  # line length is left to the formatter
+    "B905",  # zip() without strict=
+]
