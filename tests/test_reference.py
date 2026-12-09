@@ -22,7 +22,7 @@ def test_bundled_reference():
 
 
 def test_bundled_alternative_contig_copies():
-    """Releases 80 and 81 list genes on alternative contigs under the same name (known issue 1)."""
+    """Releases 80 and 81 list genes on alternative contigs under the same name."""
     ref = load_reference()
     assert len(ref.genes(81).by_name["HLA-A"]) == 8
     assert len(ref.genes(82).by_name["HLA-A"]) == 1
@@ -56,7 +56,7 @@ def test_hgnc_symbols_ignore_status_and_respect_locus_group(ref):
     symbols = ref.hgnc_symbols()
     assert {"A", "K", "AS"} <= symbols
     assert "PG1" not in symbols  # locus group pseudogene
-    assert "W" in symbols  # a withdrawn entry passes: the filter ignores Status (known issue 4)
+    assert "W" in symbols  # a withdrawn entry passes: the filter ignores Status
 
 
 def test_hgnc_file_replaces_table(tmp_path):

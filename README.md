@@ -163,30 +163,6 @@ downloaded; pass an HGNC custom download with the columns *Approved symbol*, *St
 
 `download --from-release 80 --release 110` reproduces the bundled Ensembl tables byte for byte.
 
-## Known issues (future work)
-
-None of these is changed in version 0.1.
-
-1. **Alternative-contig copies in releases 80 and 81.** The main GTFs of these two releases list genes on
-   alternative haplotype contigs under the same name (4,784 and 5,540 genes off the primary chromosomes;
-   8 genes named HLA-A against 1 from release 82 on). A symbol is split evenly over all copies, and the
-   alternative copies are dropped by the release-110 biotype filter, so the gene keeps a fraction of its
-   counts (HLA-A one eighth). This affects symbol-input data detected at release 80 or 81. Possible fix:
-   candidates on primary chromosomes only (the bundled gene table carries the contig for this).
-2. **The antisense filter depends on the release.** The biotype is `antisense` in releases 80–89 and 92–96,
-   `antisense_RNA` in 90–91, and absent from 97 on. Antisense genes are therefore removed for data detected
-   at some releases and kept for others. Possible fix: no antisense removal, or one release-independent
-   definition.
-3. **PAR genes are averaged.** Where the `_PAR_Y` copy has zero counts, the mean halves the X count.
-   Possible fix: sum the two copies, which also removes the only rounding step.
-4. **The HGNC filter matches by symbol and ignores `Status`.** Genes renamed between Ensembl 110 and the
-   HGNC table are dropped (for example PIFO/CIMAP3, C1orf112/FIRRM), and withdrawn entries with a kept locus
-   group pass. Possible fix: match on HGNC's Ensembl gene ID column and require `Approved`.
-5. **Even splits ignore the mapping score.** `stable_id_event` carries a score per mapping; session
-   87→88 splits 24 IDs twelve ways.
-6. **Scope.** Other species and backed (out-of-core) AnnData files are not supported. Releases above 110
-   work only after `download`.
-
 ## Limitations
 
 - Human, assembly GRCh38, Ensembl releases 80–110 with the bundled data.
@@ -194,6 +170,7 @@ None of these is changed in version 0.1.
 - Made for raw counts. The map is linear, so other additive values can be passed, but splitting and summing
   normalised or log-transformed values is not meaningful.
 - An Ensembl ID is recognised by the prefix `ENSG`.
+- Backed (out-of-core) AnnData files are not supported.
 
 ## Data sources and licences
 

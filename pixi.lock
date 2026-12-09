@@ -1513,8 +1513,8 @@ packages:
   requires_python: '>=3.7'
 - pypi: ./
   name: gene-release-align
-  version: 0.1.0
-  sha256: 632b33807669449ff954e489ca143a1c80db677a7e017375d1b35e4940a0ec3d
+  version: 0.1.1
+  sha256: e32b3514de132679174ba77a19cc8532b237fcbc1bf7927c96eab4929ad2c4ab
   requires_dist:
   - numpy>=1.23
   - scipy>=1.9

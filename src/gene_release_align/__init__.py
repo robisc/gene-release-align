@@ -11,7 +11,7 @@ target release (default 110) and returns the result as a sparse linear map with 
     gene_map.report()
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .anndata_io import align, read_10x_folder, read_input  # noqa: E402
 from .detect import ReleaseMatch, detect_release  # noqa: E402

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-09)
+
+- README streamlined. No change to the code or the bundled data.
+
 ## 0.1.0 (2026-12-09)
 
 First release.

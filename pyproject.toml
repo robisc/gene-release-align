@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gene-release-align"
-version = "0.1.0"
+version = "0.1.1"
 description = "Align the gene identifiers of single-cell count matrices to one Ensembl release (human, GRCh38, releases 80-110)"
 readme = "README.md"
 license = "MIT"
