@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "gene-release-align: aligning the gene identifiers of single-cell count matrices to one Ensembl release"
-version: 0.1.1
-date-released: "2026-12-09"
+version: 0.1.2
+date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/robisc/gene-release-align"
 authors:
@@ -14,3 +14,30 @@ keywords:
   - Ensembl
   - HGNC
   - gene identifiers
+references:
+  - type: article
+    title: "An integrated cardiac transcriptome atlas defines core disease and ageing signatures of the human heart"
+    status: preprint
+    journal: "bioRxiv"
+    year: 2026
+    doi: "10.64898/2026.12.21.775682"
+    url: "https://www.biorxiv.org/content/10.64898/2026.12.21.775682"
+    authors:
+      - family-names: Schmitt
+        given-names: "Robin J. E. A."
+        affiliation: "King's College London British Heart Foundation Centre of Research Excellence, School of Cardiovascular & Metabolic Medicine and Sciences, King's College London, London, UK"
+      - family-names: Oexner
+        given-names: "Rafael R."
+        affiliation: "King's College London British Heart Foundation Centre of Research Excellence, School of Cardiovascular & Metabolic Medicine and Sciences, King's College London, London, UK; Department of Internal Medicine I, University Hospital Würzburg, University of Würzburg, Würzburg, Germany"
+      - family-names: Takemura-James
+        given-names: "Catherine K."
+        affiliation: "King's College London British Heart Foundation Centre of Research Excellence, School of Cardiovascular & Metabolic Medicine and Sciences, King's College London, London, UK"
+      - family-names: Zoccarato
+        given-names: "Anna"
+        affiliation: "King's College London British Heart Foundation Centre of Research Excellence, School of Cardiovascular & Metabolic Medicine and Sciences, King's College London, London, UK"
+      - family-names: Theofilatos
+        given-names: "Konstantinos"
+        affiliation: "King's College London British Heart Foundation Centre of Research Excellence, School of Cardiovascular & Metabolic Medicine and Sciences, King's College London, London, UK"
+      - family-names: Shah
+        given-names: "Ajay M."
+        affiliation: "King's College London British Heart Foundation Centre of Research Excellence, School of Cardiovascular & Metabolic Medicine and Sciences, King's College London, London, UK"

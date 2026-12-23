@@ -14,6 +14,9 @@ Scope: human, GRCh38, Ensembl releases 80–110, raw counts.
 - Works on sparse matrices; a laptop is enough (about 11,500 cells x 59,000 genes: 18 s, 2.8 GB).
 - Dependencies: numpy, scipy, pandas, anndata.
 
+The package was developed for the publication *An integrated cardiac transcriptome atlas defines core disease and ageing signatures of the human heart*
+(<https://www.biorxiv.org/content/10.64898/2026.12.21.775682>).
+
 ## Install
 
 ```sh
@@ -198,4 +201,8 @@ pixi run python tools/build_bundled_data.py --help    # rebuild the bundled tabl
 
 ## Citation
 
-If you use this package, please cite it (see [`CITATION.cff`](CITATION.cff)).
+If you use this package, please cite it (see [`CITATION.cff`](CITATION.cff)) and the publication it was
+developed for:
+
+> Schmitt RJEA, Oexner RR, Takemura-James CK, Zoccarato A, Theofilatos K, Shah AM. An integrated cardiac transcriptome atlas defines core disease and ageing signatures of the human heart.
+> bioRxiv 2026.12.21.775682 (2026). <https://www.biorxiv.org/content/10.64898/2026.12.21.775682>

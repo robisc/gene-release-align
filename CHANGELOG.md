@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 (2026-12-23)
+
+- References the publication the package was developed for in the README, `CITATION.cff` and the
+  project URLs: *An integrated cardiac transcriptome atlas defines core disease and ageing signatures of the human heart*.
+  No change to the code or the bundled data.
+
 ## 0.1.1 (2026-12-09)
 
 - README streamlined. No change to the code or the bundled data.

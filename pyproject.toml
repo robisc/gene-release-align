@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gene-release-align"
-version = "0.1.1"
+version = "0.1.2"
 description = "Align the gene identifiers of single-cell count matrices to one Ensembl release (human, GRCh38, releases 80-110)"
 readme = "README.md"
 license = "MIT"
@@ -34,6 +34,7 @@ dependencies = [
 Homepage = "https://github.com/robisc/gene-release-align"
 Issues = "https://github.com/robisc/gene-release-align/issues"
 Changelog = "https://github.com/robisc/gene-release-align/blob/main/CHANGELOG.md"
+Publication = "https://www.biorxiv.org/content/10.64898/2026.12.21.775682"
 
 [project.scripts]
 gene-release-align = "gene_release_align.cli:main"
